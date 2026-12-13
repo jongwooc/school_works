@@ -1,0 +1,24 @@
+model_dir: transformer_step_training_4
+
+data:
+  train_features_file: with_trigger.sen
+  train_labels_file: with_trigger.script
+  eval_features_file: with_trigger.sen
+  eval_labels_file: with_trigger.script
+  source_vocabulary: 4th_with_trigger.vocab
+  target_vocabulary: 4th_with_trigger.vocab
+  source_tokenization: tokenizer.yml
+  target_tokenization: tokenizer.yml
+
+
+train:
+  save_checkpoints_steps: 1000
+  batch_size: 4096
+
+eval:
+  external_evaluators: BLEU
+  batch_size: 64
+
+
+infer:
+  batch_size: 256 

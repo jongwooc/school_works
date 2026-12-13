@@ -1,0 +1,11 @@
+type: OpenNMTTokenizer
+
+data:
+  source_tokenization: tokenizer.yml
+  target_tokenization: tokenizer.yml
+
+params:
+  mode: aggressive
+  joiner_annotate: true
+  segment_numbers: true
+  segment_alphabet_change: true

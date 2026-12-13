@@ -1,0 +1,2 @@
+wait until our is greater than 5 , and then turn on TV
+wait until hour is greater than 5 , and then turn on TV

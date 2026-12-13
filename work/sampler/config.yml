@@ -1,0 +1,25 @@
+model_dir: transformer_model_final
+
+data:
+  train_features_file: train.sen
+  train_labels_file: train.script
+  eval_features_file: test.sen
+  eval_labels_file: test.script
+  source_vocabulary: final.vocab
+  target_vocabulary: final.vocab
+  source_tokenization: tokenizer.yml
+  target_tokenization: tokenizer.yml
+
+train:
+  save_checkpoints_steps: 1000
+  batch_size: 4096 
+  decay epoch_only: true
+  start_decay_at: 50000
+
+eval:
+  external_evaluators: BLEU
+  batch_size: 64
+
+
+infer:
+  batch_size: 1 

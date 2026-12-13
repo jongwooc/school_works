@@ -1,0 +1,42 @@
+#--------------------------------------------------------------
+# 
+#  Project #5: Optimizing performance on a pipelined processor
+#
+#  June 5, 2018
+#
+#  Jin-Soo Kim (jinsoo.kim@snu.ac.kr)
+#  Systems Software & Architecture Laboratory
+#  Dept. of Computer Science and Engineering
+#  Seoul National University
+#
+#--------------------------------------------------------------
+
+# Test program for mrmovb instruction 
+
+  irmovq 	$0x100, %rdx
+nop
+nop
+nop
+nop
+  irmovq 	$0xcafebabe12345678, %rax
+  nop
+  nop
+  nop
+  nop
+  rmmovq	%rax, (%rdx)
+nop
+nop
+nop
+nop
+  mrmovb	2(%rdx), %rbx
+nop
+nop
+nop
+nop
+  mrmovb	4(%rdx), %rcx		# should sign-extended
+nop
+nop
+nop
+nop
+  halt
+  

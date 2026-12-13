@@ -1,0 +1,14 @@
+model_checkpoint_path: "ckpt-5000"
+all_model_checkpoint_paths: "ckpt-0"
+all_model_checkpoint_paths: "ckpt-1000"
+all_model_checkpoint_paths: "ckpt-2000"
+all_model_checkpoint_paths: "ckpt-3000"
+all_model_checkpoint_paths: "ckpt-4000"
+all_model_checkpoint_paths: "ckpt-5000"
+all_model_checkpoint_timestamps: 1579046288.8052375
+all_model_checkpoint_timestamps: 1579049044.985357
+all_model_checkpoint_timestamps: 1579051636.5796356
+all_model_checkpoint_timestamps: 1579054226.8908172
+all_model_checkpoint_timestamps: 1579056818.3082173
+all_model_checkpoint_timestamps: 1579059409.1844456
+last_preserved_timestamp: 1579045933.9004688
