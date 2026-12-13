@@ -1,0 +1,217 @@
+layer {
+  name: "front"
+  time_unit: "usec"
+  cpu: 1944.0
+  cpu2: 1944.0
+  gpu: 999999.0
+}
+layer {
+  name: "c1"
+  time_unit: "usec"
+  cpu: 4057.0
+  cpu2: 4057.0
+  gpu: 1073.0
+}
+layer {
+  name: "c2"
+  time_unit: "usec"
+  cpu: 2767.0
+  cpu2: 2767.0
+  gpu: 547.0
+}
+layer {
+  name: "c3"
+  time_unit: "usec"
+  cpu: 8395.0
+  cpu2: 8395.0
+  gpu: 1710.0
+}
+layer {
+  name: "c4"
+  time_unit: "usec"
+  cpu: 2211.0
+  cpu2: 2211.0
+  gpu: 567.0
+}
+layer {
+  name: "c5"
+  time_unit: "usec"
+  cpu: 5250.0
+  cpu2: 5250.0
+  gpu: 1194.0
+}
+layer {
+  name: "c6"
+  time_unit: "usec"
+  cpu: 3394.0
+  cpu2: 3394.0
+  gpu: 589.0
+}
+layer {
+  name: "c7"
+  time_unit: "usec"
+  cpu: 6571.0
+  cpu2: 6571.0
+  gpu: 1588.0
+}
+layer {
+  name: "c8"
+  time_unit: "usec"
+  cpu: 1324.0
+  cpu2: 1324.0
+  gpu: 429.0
+}
+layer {
+  name: "c9"
+  time_unit: "usec"
+  cpu: 4053.0
+  cpu2: 4053.0
+  gpu: 1026.0
+}
+layer {
+  name: "c10"
+  time_unit: "usec"
+  cpu: 2248.0
+  cpu2: 2248.0
+  gpu: 441.0
+}
+layer {
+  name: "c11"
+  time_unit: "usec"
+  cpu: 5030.0
+  cpu2: 5030.0
+  gpu: 1553.0
+}
+layer {
+  name: "c12"
+  time_unit: "usec"
+  cpu: 865.0
+  cpu2: 865.0
+  gpu: 356.0
+}
+layer {
+  name: "c13"
+  time_unit: "usec"
+  cpu: 2553.0
+  cpu2: 2553.0
+  gpu: 1038.0
+}
+layer {
+  name: "c14"
+  time_unit: "usec"
+  cpu: 1510.0
+  cpu2: 1510.0
+  gpu: 394.0
+}
+layer {
+  name: "c15"
+  time_unit: "usec"
+  cpu: 3705.0
+  cpu2: 3705.0
+  gpu: 1512.0
+}
+layer {
+  name: "c16"
+  time_unit: "usec"
+  cpu: 1391.0
+  cpu2: 1391.0
+  gpu: 392.0
+}
+layer {
+  name: "c17"
+  time_unit: "usec"
+  cpu: 3690.0
+  cpu2: 3690.0
+  gpu: 1491.0
+}
+layer {
+  name: "c18"
+  time_unit: "usec"
+  cpu: 1368.0
+  cpu2: 1368.0
+  gpu: 385.0
+}
+layer {
+  name: "c19"
+  time_unit: "usec"
+  cpu: 3702.0
+  cpu2: 3702.0
+  gpu: 1494.0
+}
+layer {
+  name: "c20"
+  time_unit: "usec"
+  cpu: 1391.0
+  cpu2: 1391.0
+  gpu: 398.0
+}
+layer {
+  name: "c21"
+  time_unit: "usec"
+  cpu: 3732.0
+  cpu2: 3732.0
+  gpu: 1516.0
+}
+layer {
+  name: "c22"
+  time_unit: "usec"
+  cpu: 1407.0
+  cpu2: 1407.0
+  gpu: 390.0
+}
+layer {
+  name: "c23"
+  time_unit: "usec"
+  cpu: 3763.0
+  cpu2: 3763.0
+  gpu: 1509.0
+}
+layer {
+  name: "c24"
+  time_unit: "usec"
+  cpu: 524.0
+  cpu2: 524.0
+  gpu: 351.0
+}
+layer {
+  name: "c25"
+  time_unit: "usec"
+  cpu: 4274.0
+  cpu2: 4274.0
+  gpu: 961.0
+}
+layer {
+  name: "c26"
+  time_unit: "usec"
+  cpu: 1127.0
+  cpu2: 1127.0
+  gpu: 352.0
+}
+layer {
+  name: "c27"
+  time_unit: "usec"
+  cpu: 8040.0
+  cpu2: 8040.0
+  gpu: 1371.0
+}
+layer {
+  name: "p1"
+  time_unit: "usec"
+  cpu: 126.0
+  cpu2: 126.0
+  gpu: 27.0
+}
+layer {
+  name: "c28"
+  time_unit: "usec"
+  cpu: 471.0
+  cpu2: 471.0
+  gpu: 803.0
+}
+layer {
+  name: "back"
+  time_unit: "usec"
+  cpu: 37.0
+  cpu2: 37.0
+  gpu: 999999.0
+}
