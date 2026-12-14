@@ -27,7 +27,7 @@ Engineering & AI Architecture Portfolio
 	C, Y86-64 Assembly	커스텀 부동소수점(TinyFP) 연산자 구현, Y86-64 어셈블리 이미지 처리 및 SEQ / PIPE CPU 시뮬레이터 제어 로직 개선
 
 
-추가자료 (Cloud & Microservices)
+추가자료 (Cloud & MS services)
 
 https://github.com/jongwooc/azure_test
 
