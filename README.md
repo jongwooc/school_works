@@ -1,7 +1,14 @@
 Engineering & AI Architecture Portfolio
 
 #Azure-AKS #Kubernetes #Docker #Microservices #Azure-OpenAI #C++ #Python #NPU-Porting #Context-Engineering #Data-Augmentation #AI-Governance
-소형 언어 모델(SLM) 데이터 파이프라인, C++ 및 상용 Solver를 이용한 수리 모델링, 웹 시연 프로토타입, NPU Simulator를 위한 포팅, C 기반의 시스템 아키텍처 구현 등을 직접 설계하고 구현한 수제 코드 아카이브입니다.
+
+- 소형 언어 모델(SLM) 데이터 파이프라인
+- C++ 및 상용 Solver를 이용한 수리 모델링
+- 웹 시연 프로토타입
+- NPU Simulator를 위한 포팅
+- C 기반의 시스템 아키텍처 구현
+
+  등을 직접 설계하고 구현한 수제 코드 아카이브입니다.
 (모든 코드는 작성 당시의 원본 스타일과 로직을 별도 리팩토링 없이 그대로 보존하였습니다.)
 
 디렉터리 안내
