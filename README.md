@@ -29,5 +29,8 @@ Engineering & AI Architecture Portfolio
 
 추가자료 (Cloud & Microservices)
 
+https://github.com/jongwooc/azure_test
+
 최근 서버 엔지니어 포지션을 준비하며 직접 구축·배포해 본 Docker 및 Kubernetes 기반 마이크로서비스 포트폴리오입니다.
+
 • 기반 아키텍처: Microsoft Azure AKS Store Demo (Polyglot Microservices, RabbitMQ, DocumentDB, Azure OpenAI 연동)
